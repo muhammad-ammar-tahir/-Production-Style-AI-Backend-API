@@ -1,0 +1,7 @@
+GitHub repository link — to be completed after manual upload
+
+https://github.com/YOUR_USERNAME/module8-orbit-docs-ai
+
+This is a placeholder, not a published repository. Replace it with the actual
+repository URL after following Section 8 of README.md. If the repository is
+private, grant your instructor access before submitting.

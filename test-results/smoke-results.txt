@@ -1,0 +1,4 @@
+PASS GET /health is 200
+PASS GET /ready is 200
+PASS no key -> 401
+PASS ask -> 201 with answer
